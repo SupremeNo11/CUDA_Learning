@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lvlang/workspace/cuda_learning/CL/exercises/04_matrix_add/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

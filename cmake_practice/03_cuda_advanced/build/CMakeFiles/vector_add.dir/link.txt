@@ -1,0 +1,1 @@
+/usr/lib/nvidia-cuda-toolkit/bin/g++ -Wl,--dependency-file=CMakeFiles/vector_add.dir/link.d @CMakeFiles/vector_add.dir/objects1.rsp -o /home/lvlang/workspace/cuda_learning/CL/cmake_practice/03_cuda_advanced/bin/vector_add @CMakeFiles/vector_add.dir/linkLibs.rsp -L"/usr/lib/x86_64-linux-gnu/stubs" -L"/usr/lib/x86_64-linux-gnu"

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lvlang/workspace/cuda_learning/CL/build/cmake_install.cmake",
+		"/home/lvlang/workspace/cuda_learning/CL/build/0_hello_world/cmake_install.cmake",
+		"/home/lvlang/workspace/cuda_learning/CL/build/exercises/01_vector_add/cmake_install.cmake",
+		"/home/lvlang/workspace/cuda_learning/CL/build/exercises/02_vector_mul/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

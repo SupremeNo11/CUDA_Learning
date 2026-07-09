@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/lvlang/workspace/cuda_learning/CL/exercises/03_dot_product/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

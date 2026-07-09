@@ -1,0 +1,3 @@
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/01_basic/build/CMakeFiles/basic_app.dir
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/01_basic/build/CMakeFiles/edit_cache.dir
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/01_basic/build/CMakeFiles/rebuild_cache.dir

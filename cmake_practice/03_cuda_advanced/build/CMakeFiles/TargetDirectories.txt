@@ -1,0 +1,3 @@
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/03_cuda_advanced/build/CMakeFiles/vector_add.dir
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/03_cuda_advanced/build/CMakeFiles/edit_cache.dir
+/home/lvlang/workspace/cuda_learning/CL/cmake_practice/03_cuda_advanced/build/CMakeFiles/rebuild_cache.dir
